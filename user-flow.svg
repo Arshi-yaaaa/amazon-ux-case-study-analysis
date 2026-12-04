@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="560" viewBox="0 0 1400 560">
+<rect width="1400" height="560" fill="#f8f8f8"/>
+<style>
+text{font-family:Arial,sans-serif;fill:#303030}.title{font-size:30px;font-weight:bold}.step{font-size:17px;font-weight:bold}.sub{font-size:13px;fill:#666}.node{fill:#fff;stroke:#777;stroke-width:2}.start{fill:#e8e8e8;stroke:#777;stroke-width:2}.arrow{stroke:#555;stroke-width:3;fill:none;marker-end:url(#arr)}
+</style>
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#555"/></marker></defs>
+<text x="60" y="65" class="title">Amazon Shopping – Main User Flow</text>
+<text x="60" y="95" class="sub">A simplified journey from product discovery to order confirmation</text>
+<rect x="50" y="190" width="150" height="90" rx="10" class="start"/><text x="125" y="228" text-anchor="middle" class="step">Open</text><text x="125" y="252" text-anchor="middle" class="step">Amazon</text>
+<rect x="250" y="190" width="170" height="90" rx="10" class="node"/><text x="335" y="228" text-anchor="middle" class="step">Search / Browse</text><text x="335" y="252" text-anchor="middle" class="sub">Find a product</text>
+<rect x="470" y="190" width="170" height="90" rx="10" class="node"/><text x="555" y="228" text-anchor="middle" class="step">Search Results</text><text x="555" y="252" text-anchor="middle" class="sub">Filter and compare</text>
+<rect x="690" y="190" width="170" height="90" rx="10" class="node"/><text x="775" y="228" text-anchor="middle" class="step">Product Page</text><text x="775" y="252" text-anchor="middle" class="sub">Details and reviews</text>
+<rect x="910" y="190" width="150" height="90" rx="10" class="node"/><text x="985" y="228" text-anchor="middle" class="step">Add to Cart</text><text x="985" y="252" text-anchor="middle" class="sub">Choose quantity</text>
+<rect x="1110" y="190" width="230" height="90" rx="10" class="node"/><text x="1225" y="228" text-anchor="middle" class="step">Review Cart</text><text x="1225" y="252" text-anchor="middle" class="sub">Check items and total</text>
+<path d="M200 235 H245 M420 235 H465 M640 235 H685 M860 235 H905 M1060 235 H1105" class="arrow"/>
+<rect x="410" y="390" width="220" height="90" rx="10" class="node"/><text x="520" y="428" text-anchor="middle" class="step">Checkout</text><text x="520" y="452" text-anchor="middle" class="sub">Address and payment</text>
+<rect x="790" y="390" width="250" height="90" rx="10" class="start"/><text x="915" y="428" text-anchor="middle" class="step">Order Confirmation</text><text x="915" y="452" text-anchor="middle" class="sub">Order placed</text>
+<path d="M1225 280 V335 H520 V385" class="arrow"/><path d="M630 435 H785" class="arrow"/>
+<text x="60" y="525" class="sub">Note: Simplified conceptual flow for the case study; exact screens and steps may vary by device, account, and order.</text>
+</svg>
